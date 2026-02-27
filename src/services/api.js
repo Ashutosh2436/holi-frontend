@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API = axios.create({ baseURL: 'https://southeast-three-librarian-helmet.trycloudflare.com/api' });
+const API = axios.create({ baseURL: import.meta.env.VITE_API_URL || 'https://southeast-three-librarian-helmet.trycloudflare.com/api' });
 
 API.interceptors.request.use((config) => {
     const user = JSON.parse(localStorage.getItem('holiUser') || 'null');
