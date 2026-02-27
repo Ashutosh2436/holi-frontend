@@ -32,10 +32,15 @@ const HomePage = () => {
 
             {/* Hero */}
             <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
-                <ColorBlob color="#FF69B4" style={{ width: 400, height: 400, top: '10%', left: '10%', animationDelay: '0s' }} />
-                <ColorBlob color="#FFD700" style={{ width: 350, height: 350, top: '20%', right: '15%', animationDelay: '2s' }} />
-                <ColorBlob color="#00BFFF" style={{ width: 300, height: 300, bottom: '15%', left: '30%', animationDelay: '4s' }} />
-                <ColorBlob color="#39FF14" style={{ width: 250, height: 250, bottom: '10%', right: '10%', animationDelay: '1s' }} />
+                {/* Background Image with Overlay */}
+                <div className="absolute inset-0 z-0">
+                    <img
+                        src="/holi-wallpaper.png"
+                        alt="Holi Colors"
+                        className="w-full h-full object-cover opacity-40 scale-105 animate-slow-zoom"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-b from-[#0a0a1a]/80 via-transparent to-[#0a0a1a]" />
+                </div>
 
                 <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
                     <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 rounded-full px-4 py-2 mb-6 text-sm">
